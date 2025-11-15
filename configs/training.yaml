@@ -1,0 +1,6 @@
+device: "cuda:4"     # train on single GPU
+save_dir: "./artifacts"
+log_dir: "./runs"
+seed: 42
+num_workers: 4
+pin_memory: true

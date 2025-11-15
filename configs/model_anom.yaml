@@ -1,0 +1,25 @@
+encoder:
+  window: 64
+  channels: 128
+  kernels: [2,3,5,6]
+attention:
+  dmax: 32
+  bias_mlp_hidden: 16
+training:
+  lr: 3e-3
+  batch_size: 256
+  epochs: 20
+  early_stop: 5
+threshold:
+  pot_q0: 0.999999
+  pot_gamma: 0.99999999
+  pot_min_exceed: 50000
+  eps_mad: 1e-6
+
+# Hyperparameters for the optional autoencoder-based anomaly detector
+autoencoder:
+  latent_dim: 16
+  lr: 1e-3
+  epochs: 20
+  batch_size: 64
+  quantile: 0.99

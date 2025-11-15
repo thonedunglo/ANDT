@@ -1,0 +1,15 @@
+data_dir: ./data
+raw_dir: ./data/raw
+processed_dir: ./data/processed
+mts:
+  train: ./data/processed/train_short.npy
+  val:   ./data/processed/val_short.npy
+  test:  ./data/processed/test.npy
+  label: ./data/processed/test_label.npy
+kg:
+  schema_path: ./data/kg/swat_schema.v0.2.json
+time:
+  # freq: "1min"        # nếu muốn resample
+split:
+  val_ratio: 0.1
+  test_ratio: 0.1
